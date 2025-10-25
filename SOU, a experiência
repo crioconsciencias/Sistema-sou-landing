@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema SOU - Descubra a ordem que falta para sua cura emocional e relacional. Mapa gratuito personalizado.">
+    <title>C.R.I.O. Consciências | SOU, A Experiência</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Analytics (Opcional) -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script> -->
+    
+    <style>
+        :root {
+            --cor-primaria: #1A237E;
+            --cor-secundaria: #4B0082;
+            --cor-destaque: #FFD700;
+            --cor-sucesso: #FF8C00;
+            --vertente-1-cor: #FF0000;
+            --vertente-2-cor: #FFA500;
+            --vertente-3-cor: #FFFF00;
+            --vertente-4-cor: #008000;
+            --vertente-5-cor: #0000FF;
+            --vertente-6-cor: #4B0082;
+            --vertente-7-cor: #EE82EE;
+        }
+
+        body {
+            background-color: var(--cor-primaria);
+            color: #E0E0E0;
+            font-family: 'Arial', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .header-bg {
+            background-color: rgba(26, 35, 126, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        
+        .cta-button {
+            background-color: var(--cor-destaque);
+            color: var(--cor-primaria);
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px -3px rgba(255, 215, 0, 0.4);
+        }
+        
+        .vertente-card {
+            background-color: rgba(75, 0, 130, 0.7);
+            border-left: 4px solid;
+            transition: all 0.3s ease;
+        }
+        
+        .vertente-card:hover {
+            transform: translateY(-5px);
+            background-color: rgba(75, 0, 130, 0.9);
+        }
+
+        /* Cores das vertentes */
+        .border-vertente-1 { border-color: var(--vertente-1-cor); }
+        .border-vertente-2 { border-color: var(--vertente-2-cor); }
+        .border-vertente-3 { border-color: var(--vertente-3-cor); }
+        .border-vertente-4 { border-color: var(--vertente-4-cor); }
+        .border-vertente-5 { border-color: var(--vertente-5-cor); }
+        .border-vertente-6 { border-color: var(--vertente-6-cor); }
+        .border-vertente-7 { border-color: var(--vertente-7-cor); }
+
+        .text-cor-destaque { color: var(--cor-destaque); }
+        .bg-cor-primaria { background-color: var(--cor-primaria); }
+        .bg-cor-secundaria { background-color: var(--cor-secundaria); }
+        .border-cor-sucesso { border-color: var(--cor-sucesso); }
+
+        /* Animações */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fadeInUp {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+        }
+    </style>
+</head>
+<body class="selection:bg-yellow-400 selection:text-indigo-900">
+
+    <header class="sticky top-0 z-50 py-4 header-bg shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="h-10 w-10 bg-cor-destaque rounded-full flex items-center justify-center text-cor-primaria font-bold text-lg">C</div>
+                <h1 class="text-2xl font-bold text-gray-100 hidden sm:block">C.R.I.O. Consciências</h1>
+            </div>
+            <p class="text-sm font-semibold text-cor-destaque">Alta Ciência com Profunda Consciência</p>
+        </div>
+    </header>
+
+    <section class="relative pt-16 pb-20 overflow-hidden text-center gradient-bg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl md:text-7xl font-extrabold mb-4 text-white leading-tight animate-fadeInUp">
+                PARE DE LUTAR. <span class="text-cor-destaque block mt-2">COMECE A DECIDIR.</span>
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 text-gray-300 max-w-4xl mx-auto animate-fadeInUp delay-100">
+                O <strong class="text-cor-destaque">Sistema SOU</strong> é o mapa que decodifica sua vida em 3 níveis: <strong class="text-cor-destaque">Causa, Lei e Efeito</strong>. Descubra a ordem que falta para a sua cura emocional e relacional.
+            </p>
+            <a href="#mapa-gratuito" class="cta-button inline-block py-4 px-12 text-2xl font-bold rounded-full uppercase tracking-wider shadow-lg animate-fadeInUp delay-200">
+                Gere Seu Mapa SOU GRATUITO Agora!
+            </a>
+        </div>
+    </section>
+
+    <!-- Restante do código permanece igual ao anterior... -->
+
+    <section id="mapa-gratuito" class="py-16 text-center bg-cor-secundaria border-t-4 border-cor-sucesso">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl md:text-5xl font-extrabold mb-6 text-cor-destaque animate-fadeInUp">
+                SEU MAPA PESSOAL AGORA É UM MANUAL
+            </h3>
+            <p class="text-xl text-gray-200 mb-8 animate-fadeInUp delay-100">
+                Chega de viver sem sentido e de lutar em círculos. A <strong class="text-cor-destaque">SOU</strong> te mostra a Ordem.
+            </p>
+            <!-- SUBSTITUA ESTE LINK PELO SEU LINK REAL -->
+            <a href="https://seusite.com/gerar-mapa-gratuito" class="cta-button inline-block py-5 px-16 text-3xl font-black rounded-full uppercase tracking-widest shadow-2xl animate-pulse animate-fadeInUp delay-200">
+                CLICA AQUI! GERE SEU MAPA GRATUITO SOU
+            </a>
+            <p class="text-lg text-gray-400 mt-4 animate-fadeInUp delay-300">
+                E descubra de uma vez por todas <strong class="text-cor-destaque">A Razão da Sua Vida.</strong>
+            </p>
+        </div>
+    </section>
+
+    <footer class="py-6 bg-gray-900 text-center text-gray-500">
+        <p>&copy; 2025 C.R.I.O. Consciências | Sistema SOU. Todos os direitos reservados.</p>
+        <p class="text-sm mt-1">Alta Ciência com Profunda Consciência.</p>
+    </footer>
+
+    <script>
+        // Script simples para tracking de cliques (opcional)
+        document.querySelectorAll('a[href*="#mapa-gratuito"]').forEach(link => {
+            link.addEventListener('click', function() {
+                // Aqui você pode adicionar Google Analytics ou outro tracking
+                console.log('CTA clicado - Mapa Gratuito');
+            });
+        });
+    </script>
+
+</body>
+</html>
